@@ -80,4 +80,5 @@ Once they agree to the deal give them additional information:
 
 ## Level Up
 After signing the contract with Flame Zodge:
-![[level-up-image.jpeg]]
+
+![[../../Utilities/level-up-image.jpeg]]
