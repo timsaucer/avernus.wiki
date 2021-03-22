@@ -66,10 +66,10 @@ Once they agree to the deal give them additional information:
 
 ## Important NPCs
 
-**[[Chahra Shav]] and [[Ziem Shav]]**: Refugees from Elturel to Baldur's Gate with their 6 children.
-**[[Rungreda Kragmane]]**: Refugee from Elturel to Baldur's Gate
-**[[Tarrin Araric]]**: Refugee from Elturel to Baldur's Gate
-**[[Flame Zodge]]**: Runs the Flaming Fist and offers job to the adventurers.
+- **[[Chahra Shav]] and [[Ziem Shav]]**: Refugees from Elturel to Baldur's Gate with their 6 children.
+- **[[Rungreda Kragmane]]**: Refugee from Elturel to Baldur's Gate
+- **[[Tarrin Araric]]**: Refugee from Elturel to Baldur's Gate
+- **[[Flame Zodge]]**: Runs the Flaming Fist and offers job to the adventurers.
 
 ## Potential Monsters
 - 1-2 [[Thug]] per PC
